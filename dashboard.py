@@ -154,8 +154,9 @@ def main():
         pestana_diagnostico(d)
     st.divider()
     st.caption("Fuente: Oficina Nacional de Estadística (ONE), indicadores de calidad del sector eléctrico nacional.")
-    with st.expander("Integrantes del equipo"):
-        st.write("Dishley Sylvain · Mildred P. Pena · Aderson Alcántara · Rosaly Balbuena · Jonathan Lorenzo Contrera · Máximo Herrera")
+     with st.expander("Integrantes del equipo"):
+        st.write("Dishley Sylvain · Mildred P. Pena · Aderson Alcántara · Rosaly Balbuena · Jonathan Lorenzo Contrera")
+
 
 
 main()
